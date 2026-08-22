@@ -65,3 +65,22 @@ lives in [Onchain Protocol Engineering](https://github.com/pranay123-stack/oncha
 because its subject is Uniswap v4, but as a front-end reference it belongs here too.
 
 **Tech across this portfolio:** TypeScript, NestJS, Next.js, Go, PostgreSQL, Prisma, Redis, Docker
+
+---
+
+## Early Work *(archived)*
+
+These are kept public for completeness and are labelled honestly rather than featured.
+
+### CreatorHub — content creator platform
+A React front-end demo for a creator platform. **Archived: front-end only, mock data, no
+backend.** Authentication is a lookup against a static array, so it demonstrates UI
+composition and nothing more. Its own description says as much.
+
+[View repository →](https://github.com/pranay123-stack/creator-platform)
+
+### Social Service Projects — civic tech prototype
+An Expo/React Native prototype for community-impact reporting. **Archived: one-day
+prototype** with hardcoded data and no server behind it.
+
+[View repository →](https://github.com/pranay123-stack/Social-Service-Projects-for-Recognition)
