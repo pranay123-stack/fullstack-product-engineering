@@ -61,7 +61,7 @@ Transactional lease-activation flow.
 
 [Hook Explorer](https://github.com/pranay123-stack/hook-explorer) is the best-tested
 Next.js codebase I have public — 383+ test declarations with Playwright e2e and CI. It
-lives in [Onchain Protocol Engineering](https://github.com/pranay123-stack/onchain-protocol-engineering)
+lives in [Web3 Infrastructure](https://github.com/pranay123-stack/web3-infrastructure)
 because its subject is Uniswap v4, but as a front-end reference it belongs here too.
 
 **Tech across this portfolio:** TypeScript, NestJS, Next.js, Go, PostgreSQL, Prisma, Redis, Docker
